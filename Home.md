@@ -15,10 +15,10 @@ Mobvista实时API（以下简称API）是一个简单的GET HTTP API，旨在帮
 
 如有任何问题，请联系我们的客服邮箱：publisher@mobvista.com . 
 
-[1. 请求URL](https://github.com/mobvistateam/Open-API/wiki/Basic-Request-URL)    
-[2. 基本参数](https://github.com/mobvistateam/Open-API/wiki/General-Parameters)       
-[3. 怎样获取APIKEY和APPID？](https://github.com/mobvistateam/Open-API/wiki/How-to-get-API-KEY-AND-APP-ID%3F)   
-[4. 返回](https://github.com/mobvistateam/Open-API/wiki/Response)    
-[5. 状态](https://github.com/mobvistateam/Open-API/wiki/Status)    
+[1. 请求URL](https://github.com/mobvistateam/Realtime-API-Chinese/wiki/%E8%AF%B7%E6%B1%82URL)    
+[2. 基本参数](https://github.com/mobvistateam/Realtime-API-Chinese/wiki/%E5%9F%BA%E6%9C%AC%E5%8F%82%E6%95%B0)       
+[3. 怎样获取APIKEY和APPID？](https://github.com/mobvistateam/Realtime-API-Chinese/wiki/%E6%80%8E%E6%A0%B7%E8%8E%B7%E5%8F%96APIKEY%E5%92%8CAPPID%EF%BC%9F)   
+[4. 返回](https://github.com/mobvistateam/Realtime-API-Chinese/wiki/%E8%BF%94%E5%9B%9E)    
+[5. 状态码](https://github.com/mobvistateam/Realtime-API-Chinese/wiki/%E7%8A%B6%E6%80%81%E7%A0%81)    
 
 ***
