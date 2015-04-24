@@ -3,7 +3,7 @@
 _Version 2.0_    
 
 **概述**      
-Mobvista实时API（以下简称API）是一个简单的GET HTTP API，旨在帮助您实时地获取Mobvista的广告展示在移动设备上。
+Mobvista实时API（以下简称API）是一个简单的广告请求接口，旨在帮助您最优地获取广告展示在用户的移动设备上。
 
 基本原理：
 - 请求。 App从客户端或者服务器发送请求到API。
