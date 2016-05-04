@@ -1,1 +1,1 @@
-请求API的地址 : http://net.rayjump.com/openapi/ad/v2
+请求API的地址 : http://net.rayjump.com/openapi/ads
